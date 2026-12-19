@@ -1,3 +1,10 @@
+"""Write the cold email subject line formula entry.
+
+The entry pairs a reusable subject line template with one concrete
+example, checks that the combined text stays under forty words, and
+writes the result to the entry output file.
+"""
+
 import os
 
 LINES = [
